@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevOps Engineer Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Helvetica Neue", Arial, sans-serif;
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0b1020 100%);
+      color: #e2e8f0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px;
+    }
+    .container {
+      max-width: 720px;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: 18px;
+      padding: 32px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(94, 234, 212, 0.1);
+      color: #5eead4;
+      font-size: 0.9rem;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      border: 1px solid rgba(94, 234, 212, 0.3);
+    }
+    h1 {
+      margin: 12px 0 8px;
+      font-size: 2.2rem;
+      letter-spacing: -0.02em;
+      color: #e2e8f0;
+    }
+    .subhead {
+      color: #cbd5e1;
+      font-size: 1.1rem;
+      margin: 0 0 24px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 20px;
+    }
+    .card {
+      padding: 18px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(148, 163, 184, 0.15);
+    }
+    .label {
+      color: #94a3b8;
+      font-size: 0.9rem;
+      margin-bottom: 6px;
+      letter-spacing: 0.01em;
+    }
+    .value {
+      color: #e2e8f0;
+      font-weight: 600;
+    }
+    .footer {
+      margin-top: 28px;
+      color: #94a3b8;
+      font-size: 0.95rem;
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <span class="pill">DevOps Engineer</span>
+    <h1>Godwin Olagunju</h1>
+    <p class="subhead">Building reliable delivery pipelines, hardened NGINX fronts, and resilient cloud runtimes.</p>
+
+    <div class="grid">
+      <div class="card">
+        <div class="label">Cloud & Infra</div>
+        <div class="value">AWS, GCP, Linux, NGINX</div>
+      </div>
+      <div class="card">
+        <div class="label">CI/CD</div>
+        <div class="value">GitHub Actions, IaC, zero-downtime deploys</div>
+      </div>
+      <div class="card">
+        <div class="label">Security & Reliability</div>
+        <div class="value">Least-privilege SSH, hardened edges, observability</div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <span>Available for senior DevOps opportunities.</span>
+      <span>Portfolio: godwin.cv</span>
+    </div>
+  </div>
+</body>
+</html>
